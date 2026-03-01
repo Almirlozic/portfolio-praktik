@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+body {
+  background-color: #efe9e0;
+}
+p,
+h1,
+h2,
+h3,
+a {
+  color: #582700;
+}
+a {
+  text-decoration: none;
+  color: #582700;
+}
